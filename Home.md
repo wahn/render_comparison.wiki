@@ -1,3 +1,3 @@
 # Scenes
 
-* Cornell Box
+* [[Cornell Box|cornell-box]]
