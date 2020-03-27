@@ -1,3 +1,5 @@
+![Cornell Box rendered by Cycles](https://www.janwalter.org/assets/render_comparison_cornell_box_cycles.png)
+
 # Cornell Box
 
 See Wikipedia:
